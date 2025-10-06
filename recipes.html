@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Coffee Craft — a clean, beginner-friendly home brewing guide: beans, water, gear, and recipes.">
+  <title>Coffee Craft — Home Brewing Guide</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container row">
+      <a class="logo" href="index.html">☕ CoffeeCraft</a>
+      <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+      <nav class="nav"><a href="index.html">Home</a>\n      <a href="about.html">About</a>\n      <a href="beans-and-roasting.html">Beans</a>\n      <a href="brew-methods.html">Brew Methods</a>\n      <a href="espresso-basics.html">Espresso</a>\n      <a href="pour-over-guide.html">Pour Over</a>\n      <a href="cold-brew.html">Cold Brew</a>\n      <a href="water-and-ratio.html">Water & Ratio</a>\n      <a href="gear-checklist.html">Gear</a>\n      <a class="active" href="recipes.html">Recipes</a>\n      <a href="faq.html">FAQ</a>\n      <a href="contact.html">Contact</a></nav>
+    </div>
+  </header>
+
+  <main class="container content">
+
+      <h1>Recipes</h1>
+      <div class="grid two">
+        <div class="card">
+          <h3>Sweet Morning Pour</h3>
+          <p>16 g coffee, 260 g water at 94°C; 40 g bloom, then two equal pours to finish at 2:45.</p>
+        </div>
+        <div class="card">
+          <h3>Balanced French Press</h3>
+          <p>30 g coffee, 420 g water at 95°C; 4 min steep, stir & settle, plunge at 6:00.</p>
+        </div>
+        <div class="card">
+          <h3>Iced Latte</h3>
+          <p>Double shot over ice + 150 ml milk; optional vanilla syrup.</p>
+        </div>
+        <div class="card">
+          <h3>Light-Roast Espresso</h3>
+          <p>18 g in, 42 g out, 28–32 s at 95°C. Adjust grind finer if fast.</p>
+        </div>
+      </div>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container row between">
+      <small>© <span id="year"></span> CoffeeCraft • Brew better at home</small>
+      <button id="toTop" class="to-top" aria-label="Back to top">↑</button>
+    </div>
+  </footer>
+</body>
+</html>
